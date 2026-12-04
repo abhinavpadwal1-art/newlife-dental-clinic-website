@@ -7,8 +7,8 @@ For every cluster below track each seed separately with suffixes `near me`, `Wak
 | Seed cluster | Existing target / gap | Priority | GBP verification | Organic 7d/28d | Maps | Progress |
 |---|---|---|---|---|---|---|
 | Dentist; dental clinic; dental check-up; best dentist (search intent only) | / | P1 | Pending | Unavailable in this run | Unavailable | Mapped to source |
-| Root canal treatment; RCT | root-canal-treatment-wakad.html | P1 | Pending | Unavailable in this run | Unavailable | Mapped to source |
-| Dental implants | dental-implants-wakad.html | P1 | Pending | Unavailable in this run | Unavailable | Mapped to source |
+| Root canal treatment; RCT; root canal cost; RCT cost | root-canal-treatment-wakad.html | P1 | Pending | Unavailable in this run | Unavailable | Cost guidance verified in source 2026-12-04; production pending |
+| Dental implants; dental implant cost; implant and crown cost | dental-implants-wakad.html | P1 | Pending | Unavailable in this run | Unavailable | Cost guidance and snippet verified in source 2026-12-04; production pending |
 | Braces; clear aligners | braces-vs-clear-aligners-wakad.html | P2 | Pending | Unavailable in this run | Unavailable | Mapped to source |
 | Dental cleaning; scaling | teeth-cleaning-wakad.html | P2 | Pending | Unavailable in this run | Unavailable | Mapped to source |
 | Crowns; bridges | dental-crown-after-root-canal-wakad.html (partial); homepage | P2 | Pending | Unavailable in this run | Unavailable | Mapped to source |
