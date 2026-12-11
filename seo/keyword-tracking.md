@@ -1,0 +1,21 @@
+# Local SEO tracking baseline — 2026-12-11
+
+Source: repository sitemap.xml. Page existence in sitemap is not proof of treatment availability, indexing or ranking. GBP verification pending for every cluster. No specialist claims authorized.
+
+| Landing page | Candidate cluster | Priority | Geographic variants | GBP verification | Organic / Maps rank |
+|---|---|---|---|---|---|
+| / | dentist; dental clinic | P1 | near me; Wakad; Hinjewadi; Hinjawadi | Pending | Not measured / unavailable |
+| dr-anjali-ingole-dentist-wakad.html | dentist profile; dentist appointment | P1 | near me; Wakad; Hinjewadi; Hinjawadi | Pending | Not measured / unavailable |
+| root-canal-treatment-wakad.html | root canal; RCT | P1 | near me; Wakad; Hinjewadi; Hinjawadi | Pending | Not measured / unavailable |
+| dental-implants-wakad.html | dental implants; tooth implant | P1 | near me; Wakad; Hinjewadi; Hinjawadi | Pending | Not measured / unavailable |
+| braces-vs-clear-aligners-wakad.html | braces; clear aligners | P2 | near me; Wakad; Hinjewadi; Hinjawadi | Pending | Not measured / unavailable |
+| teeth-cleaning-wakad.html | teeth cleaning; scaling | P2 | near me; Wakad; Hinjewadi; Hinjawadi | Pending | Not measured / unavailable |
+| dental-crown-after-root-canal-wakad.html | dental crown after root canal | P2 | near me; Wakad; Hinjewadi; Hinjawadi | Pending | Not measured / unavailable |
+| tooth-pain-dentist-wakad.html | tooth pain dentist | P2 | near me; Wakad; Hinjewadi; Hinjawadi | Pending | Not measured / unavailable |
+| bleeding-gums-wakad.html | bleeding gums dentist | P2 | near me; Wakad; Hinjewadi; Hinjawadi | Pending | Not measured / unavailable |
+| wisdom-tooth-pain-wakad.html | wisdom tooth pain dentist | P2 | near me; Wakad; Hinjewadi; Hinjawadi | Pending | Not measured / unavailable |
+| missing-tooth-replacement-wakad.html | missing tooth replacement | P2 | near me; Wakad; Hinjewadi; Hinjawadi | Pending | Not measured / unavailable |
+| first-dental-visit-newlife-wakad.html | first dental visit | P3 | near me; Wakad; Hinjewadi; Hinjawadi | Pending | Not measured / unavailable |
+| how-to-choose-dentist-wakad-hinjawadi.html | best dentist; best dental clinic (search intent only) | P1 | near me; Wakad; Hinjewadi; Hinjawadi | Pending | Not measured / unavailable |
+
+Uncovered services: unknown until GBP categories, services and search terms are retrieved; do not infer from sitemap. Map verified additional services to existing relevant pages before proposing new pages. Track finalized GSC query/page clicks, impressions, CTR and position for equivalent 7/28-day windows separately from comparable location-specific Maps measurements. Record calls, directions, bookings and revenue only from authorized aggregate sources. No paid scans. Avoid duplicative locality pages and unsupported superlatives.
