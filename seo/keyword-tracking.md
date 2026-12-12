@@ -19,3 +19,16 @@ Source: repository sitemap.xml. Page existence in sitemap is not proof of treatm
 | how-to-choose-dentist-wakad-hinjawadi.html | best dentist; best dental clinic (search intent only) | P1 | near me; Wakad; Hinjewadi; Hinjawadi | Pending | Not measured / unavailable |
 
 Uncovered services: unknown until GBP categories, services and search terms are retrieved; do not infer from sitemap. Map verified additional services to existing relevant pages before proposing new pages. Track finalized GSC query/page clicks, impressions, CTR and position for equivalent 7/28-day windows separately from comparable location-specific Maps measurements. Record calls, directions, bookings and revenue only from authorized aggregate sources. No paid scans. Avoid duplicative locality pages and unsupported superlatives.
+
+## Homepage-only candidate coverage — 2026-12-12
+
+Source: index.html treatment headings. These are website-referenced topics, not verified GBP services. Dedicated pages are not assumed necessary; verify availability and search demand first.
+
+| Candidate cluster | Existing destination | Priority | Geographic variants | GBP / ranking status |
+|---|---|---|---|---|
+| teeth whitening; tooth whitening | /#treatments | P2 | near me; Wakad; Hinjewadi; Hinjawadi | Pending / not measured |
+| cosmetic dentistry; veneers | /#treatments | P2 | near me; Wakad; Hinjewadi; Hinjawadi | Pending / not measured |
+| dentures; removable dentures | missing-tooth-replacement-wakad.html | P2 | near me; Wakad; Hinjewadi; Hinjawadi | Pending / not measured |
+| dental fillings; cavity filling | /#treatments | P2 | near me; Wakad; Hinjewadi; Hinjawadi | Pending / not measured |
+| children's dentist; kids dental care | /#treatments | P2 | near me; Wakad; Hinjewadi; Hinjawadi | Pending / not measured |
+| tooth extraction; tooth removal | /#treatments | P2 | near me; Wakad; Hinjewadi; Hinjawadi | Pending / not measured |
