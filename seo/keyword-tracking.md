@@ -32,3 +32,17 @@ Source: index.html treatment headings. These are website-referenced topics, not 
 | dental fillings; cavity filling | /#treatments | P2 | near me; Wakad; Hinjewadi; Hinjawadi | Pending / not measured |
 | children's dentist; kids dental care | /#treatments | P2 | near me; Wakad; Hinjewadi; Hinjawadi | Pending / not measured |
 | tooth extraction; tooth removal | /#treatments | P2 | near me; Wakad; Hinjewadi; Hinjawadi | Pending / not measured |
+
+## Public directory reconciliation — 2026-12-15
+
+Source: https://www.practo.com/pune/clinic/newlife-dental-clinic-wakad (claimed profile; not GBP). Candidate gaps only; verify actual services before publishing. All variants: near me; Wakad; Hinjewadi; Hinjawadi. Organic and Maps ranks unavailable.
+
+| Candidate | Existing destination to assess | Priority | Verification |
+|---|---|---|---|
+| emergency dentist; dental emergency | tooth-pain-dentist-wakad.html | P1 | Pending; no 24-hour claim |
+| restorative dentistry | /#treatments | P2 | Pending |
+| oral surgery | wisdom-tooth-pain-wakad.html | P2 | Pending; no specialist claim |
+| laser dentistry | Uncovered | P2 | Pending equipment and service verification |
+| preventive dentistry | teeth-cleaning-wakad.html | P2 | Pending |
+
+Competitor benchmark: https://deshmukhdental.com/ lists single-sitting RCT, second opinions and treatment-specific educational articles. Assess patient decision-support content without copying or promising painless outcomes. Public directory hours conflict (Practo vs https://searchdentist.in/clinic/newlife-dental-clinic-wakad-pcmc/); no changes until verified.
