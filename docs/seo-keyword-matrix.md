@@ -44,7 +44,7 @@ Missing-tooth replacement page: cost and maintenance content updated in commit 9
 
 ## 26 December 2026 · GBP reconciliation
 
-Windsor returned Dentist as primary category, 15 structured and 5 custom services. Apply the local variants above to each seed. These rows supersede earlier gaps. Specialist titles remain on hold. No GBP search terms returned for Dec 1–23. Maps positions unavailable. Keep raw performance and patient information outside the site.
+Windsor returned Dentist as primary category, 15 structured and 5 custom services. Apply the local variants above to each seed. These rows supersede earlier gaps. Specialist titles remain on hold. December search terms pending. November terms retrieved separately. Maps positions unavailable. Keep raw performance and patient information outside the site.
 
 | Additional seeds | Target | Priority | Progress |
 |---|---|---|---|
@@ -58,3 +58,10 @@ Windsor returned Dentist as primary category, 15 structured and 5 custom service
 | Teeth cleaning in Hinjewadi | teeth-cleaning-wakad.html | P2 | Custom GBP entry mapped |
 
 Finalized GSC windows ending Dec 23 compared with immediately preceding 7 and 28 days. Both main near-me terms led to the homepage. Dentist near me improved in both windows. Dental clinic near me improved over 28 days but slipped slightly over 7. Recheck after recrawl.
+
+### November GBP terms and 26 December inspection
+
+- P1 homepage — dentist near me, dental clinic near me, dental clinic, dentist, dentist clinic near me, dentist in Hinjewadi, dentist in Wakad, dental clinic in Wakad. Bhumkar Chowk Hinjewadi query maps to directions only. No branch claimed.
+- P1 dental-implants-wakad.html — dental implant in Hinjawadi Phase 1. Keep actual clinic location. No Phase 1 branch claim.
+- Exclude competitor brand queries and dental hospital near me from service claims.
+- Google inspection confirmed 10 indexed pages. Implant, wisdom tooth and braces guides unknown. Contextual links added from first visit in c1c4c01. All 13 pages have direct phone and booking links. Check for a new Google crawl before attributing changes.
