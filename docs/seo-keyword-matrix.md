@@ -1,23 +1,23 @@
 # SEO keyword-to-page working matrix
 
-Baseline: 2026-12-03. Source: repository index.html headings and appointment options, sitemap.xml. Website-listed services are provisional until reconciled against actual GBP categories and services. No specialist titles inferred. This is a tracking document, not a public treatment page.
+Baseline: 2026-12-03. Source: repository index.html headings and appointment options, sitemap.xml. See the 26 December reconciliation below for current GBP coverage. Earlier entries are historical. No specialist titles inferred. This is a tracking document, not a public treatment page.
 
 For every cluster below track each seed separately with suffixes `near me`, `Wakad`, `in Wakad`, `Hinjewadi`, `in Hinjewadi`, `Hinjawadi`, `in Hinjawadi`, and unmodified seed; add actual GBP/GSC query variants as available. Do not create separate location doorway pages. Best-dentist queries are intent labels, not superiority claims.
 
 | Seed cluster | Existing target / gap | Priority | GBP verification | Organic 7d/28d | Maps | Progress |
 |---|---|---|---|---|---|---|
-| Dentist; dental clinic; dental check-up; best dentist (search intent only) | / | P1 | Pending | Unavailable in this run | Unavailable | Mapped to source |
-| Root canal treatment; RCT; root canal cost; RCT cost | root-canal-treatment-wakad.html | P1 | Pending | Unavailable in this run | Unavailable | Cost guidance verified in source 2026-12-04; production pending |
-| Dental implants; dental implant cost; implant and crown cost | dental-implants-wakad.html | P1 | Pending | Unavailable in this run | Unavailable | Cost guidance and snippet verified in source 2026-12-04; production pending |
+| Dentist; dental clinic; dental check-up; best dentist (search intent only) | / | P1 | GBP listed 26 Dec 2026 | Unavailable in this run | Unavailable | Mapped to source |
+| Root canal treatment; RCT; root canal cost; RCT cost | root-canal-treatment-wakad.html | P1 | GBP listed 26 Dec 2026 | Unavailable in this run | Unavailable | Cost guidance verified in source 2026-12-04; production pending |
+| Dental implants; dental implant cost; implant and crown cost | dental-implants-wakad.html | P1 | GBP listed 26 Dec 2026 | Unavailable in this run | Unavailable | Cost guidance and snippet verified in source 2026-12-04; production pending |
 | Braces; clear aligners | braces-vs-clear-aligners-wakad.html | P2 | Pending | Unavailable in this run | Unavailable | Mapped to source |
-| Dental cleaning; scaling | teeth-cleaning-wakad.html | P2 | Pending | Unavailable in this run | Unavailable | Mapped to source |
-| Crowns; bridges | dental-crown-after-root-canal-wakad.html (partial); homepage | P2 | Pending | Unavailable in this run | Unavailable | Mapped to source |
-| Teeth whitening | Homepage service section; dedicated page gap | P2 | Pending | Unavailable in this run | Unavailable | Mapped to source |
-| Cosmetic dentistry; veneers | Homepage service section; dedicated page gap | P2 | Pending | Unavailable in this run | Unavailable | Mapped to source |
-| Dentures; missing teeth | missing-tooth-replacement-wakad.html (partial); homepage | P2 | Pending | Unavailable in this run | Unavailable | Mapped to source |
-| Dental fillings; cavity care | Homepage service section; dedicated page gap | P2 | Pending | Unavailable in this run | Unavailable | Mapped to source |
-| Children’s dental care | Homepage service section; dedicated page gap | P2 | Pending | Unavailable in this run | Unavailable | Mapped to source |
-| Tooth extraction | Homepage service section; wisdom-tooth-pain-wakad.html (partial) | P2 | Pending | Unavailable in this run | Unavailable | Mapped to source |
+| Dental cleaning; scaling | teeth-cleaning-wakad.html | P2 | GBP listed 26 Dec 2026 | Unavailable in this run | Unavailable | Mapped to source |
+| Crowns; bridges | dental-crown-after-root-canal-wakad.html (partial); homepage | P2 | GBP listed 26 Dec 2026 | Unavailable in this run | Unavailable | Mapped to source |
+| Teeth whitening | Homepage service section; dedicated page gap | P2 | GBP listed 26 Dec 2026 | Unavailable in this run | Unavailable | Mapped to source |
+| Cosmetic dentistry; veneers | Homepage service section; dedicated page gap | P2 | GBP listed 26 Dec 2026 | Unavailable in this run | Unavailable | Mapped to source |
+| Dentures; missing teeth | missing-tooth-replacement-wakad.html (partial); homepage | P2 | GBP listed 26 Dec 2026 | Unavailable in this run | Unavailable | Mapped to source |
+| Dental fillings; cavity care | Homepage service section; dedicated page gap | P2 | GBP listed 26 Dec 2026 | Unavailable in this run | Unavailable | Mapped to source |
+| Children’s dental care | Homepage service section; dedicated page gap | P2 | GBP listed 26 Dec 2026 | Unavailable in this run | Unavailable | Mapped to source |
+| Tooth extraction | Homepage service section; wisdom-tooth-pain-wakad.html (partial) | P2 | GBP listed 26 Dec 2026 | Unavailable in this run | Unavailable | Mapped to source |
 | Tooth pain | tooth-pain-dentist-wakad.html | P1 | Pending | Unavailable in this run | Unavailable | Mapped to source |
 | Bleeding gums | bleeding-gums-wakad.html | P2 | Pending | Unavailable in this run | Unavailable | Mapped to source |
 | Wisdom tooth pain | wisdom-tooth-pain-wakad.html | P2 | Pending | Unavailable in this run | Unavailable | Mapped to source |
@@ -41,3 +41,20 @@ Source: current index.html and sitemap.xml (13 URLs including homepage); claimed
 | Best dental clinic (search intent only) | / | P1 | No superiority claim |
 
 Missing-tooth replacement page: cost and maintenance content updated in commit 95b214d8 (prior run reported production READY; not independently rechecked here). Current sitemap and homepage source inspected. No current GSC, Maps or conversion metrics retrieved in this run. Do not treat unrelated general medicine directory labels as verified dental services. Competitor promotes single-sitting RCT and laser therapy; retain as verification candidates only.
+
+## 26 December 2026 · GBP reconciliation
+
+Windsor returned Dentist as primary category, 15 structured and 5 custom services. Apply the local variants above to each seed. These rows supersede earlier gaps. Specialist titles remain on hold. No GBP search terms returned for Dec 1–23. Maps positions unavailable. Keep raw performance and patient information outside the site.
+
+| Additional seeds | Target | Priority | Progress |
+|---|---|---|---|
+| Online dentist booking, dental appointment | /#contact | P2 | WhatsApp request with separate confirmation |
+| Dental sealants | /#treatments | P2 | Children's dental care section |
+| Tooth reshaping | /#treatments | P2 | Cosmetic consultation |
+| Mouth guards, laser dentistry consultation | /#faq | P2 | Consultation scope only |
+| Dentist in Hinjewadi, dental clinic in Hinjewadi | / | P1 | Custom GBP entries, directions and enquiry links updated |
+| Root canal treatment in Hinjewadi | root-canal-treatment-wakad.html | P1 | Custom GBP entry, submitted and indexed |
+| Dental implant in Hinjewadi | dental-implants-wakad.html | P1 | Custom GBP entry, unknown to Google at inspection. Hero link added in ca66e4a |
+| Teeth cleaning in Hinjewadi | teeth-cleaning-wakad.html | P2 | Custom GBP entry mapped |
+
+Finalized GSC windows ending Dec 23 compared with immediately preceding 7 and 28 days. Both main near-me terms led to the homepage. Dentist near me improved in both windows. Dental clinic near me improved over 28 days but slipped slightly over 7. Recheck after recrawl.
